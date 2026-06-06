@@ -1,0 +1,28 @@
+[project]
+name = "btc-rate-cli"
+version = "0.1.0"
+description = "A tiny command-line tool that fetches the latest Bitcoin price."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Ryo" }
+]
+keywords = ["bitcoin", "crypto", "cli", "coingecko"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+btc-rate = "btc_rate.__main__:main"
+
+[tool.setuptools]
+packages = ["btc_rate"]
